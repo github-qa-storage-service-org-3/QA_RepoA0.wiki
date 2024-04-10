@@ -1,0 +1,18 @@
+Welcome to the QA_RepoA0 wiki!
+Organization deleted
+ 
+This email is to confirm that the github-qa-storage-service-org-2 organization has been deleted from GitHub by lovish1997. 
+Your organization’s repositories and content have been deleted from the system and the username will be available for registration after 90 days
+=head2 =head1 L<https://github.com/github-qa-storage-service-org-3/QA_RepoA0/wiki/_new|https://github.com/github-qa-storage-service-org-3/QA_RepoA0/wiki/_new>{{https://nightly-team-india-gui-aws.protege-dev.hycu.com/
+
+----
+
+assets/resources/login-background/bg-graph-2-11-2023.svg|Hi}}
+
+----
+
+
+
+----
+
+{{{test123{{https://nightly-team-india-gui-aws.protege-dev.hycu.com/assets/resources/login-background/bg-graph-2-11-2023.svg|https://nightly-team-india-gui-aws.protege-dev.hycu.com/assets/resources/login-background/bg-graph-2-11-2023.svg}}}}}
